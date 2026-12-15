@@ -1,0 +1,13 @@
+{
+  "name": "dai-chien-cong-truong",
+  "version": "1.0.0",
+  "description": "Đại Chiến Công Trường - game hành động 3D chạy trên trình duyệt, có chế độ online",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
